@@ -1,9 +1,9 @@
-<img src="./assets/header.svg" width="100%" alt="Muhammad Umer. Aspiring AI Engineer, Machine Learning Engineer, Generative AI Developer."/>
+<img src="./header.svg" width="100%" alt="Muhammad Umer. Aspiring AI Engineer, Machine Learning Engineer, Generative AI Developer."/>
 
 <p align="center">
-<a href="https://www.linkedin.com/in/muhammad-umer-a39319369"><img src="./assets/btn-linkedin.svg" height="44" alt="LinkedIn"/></a>
-<a href="mailto:muhammadumer.dev.ai@gmail.com"><img src="./assets/btn-email.svg" height="44" alt="Email me"/></a>
-<a href="https://github.com/muhammadumer611?tab=repositories"><img src="./assets/btn-github.svg" height="44" alt="GitHub repositories"/></a>
+<a href="https://www.linkedin.com/in/muhammad-umer-a39319369"><img src="./btn-linkedin.svg" height="44" alt="LinkedIn"/></a>
+<a href="mailto:muhammadumer.dev.ai@gmail.com"><img src="./btn-email.svg" height="44" alt="Email me"/></a>
+<a href="https://github.com/muhammadumer611?tab=repositories"><img src="./btn-github.svg" height="44" alt="GitHub repositories"/></a>
 </p>
 
 I'm an aspiring AI engineer in Pakistan, passionate about building intelligent systems using machine learning, deep learning, generative AI and AI automation. I'm finishing a software engineering degree at the University of Lahore, where my final-year research measures how often vision-language models invent findings in radiology reports.
@@ -13,10 +13,10 @@ I'm an aspiring AI engineer in Pakistan, passionate about building intelligent s
 ## Featured projects
 
 <p align="center">
-<img src="./assets/project-radtrust.svg" width="410" alt="RadTrust: radiology report hallucination quantification. Final-year research on sentence-level uncertainty and per-condition evaluation of reports written by vision-language models."/>
-<a href="https://github.com/muhammadumer611/Telco-Customer-Churn"><img src="./assets/project-churn.svg" width="410" alt="Telco Customer Churn: five classifiers compared on 7,043 customer records. Test accuracy: random forest 80.4%, logistic regression 79.6%, decision tree 76.6%, KNN 72.3%, naive Bayes 43.2%."/></a>
-<img src="./assets/project-uniassist.svg" width="410" alt="UniAssist AI: a university FAQ chatbot that uses retrieval-augmented generation over university documents."/>
-<a href="https://github.com/muhammadumer611/Ai-Agency-Website"><img src="./assets/project-agency.svg" width="410" alt="AI Agency Website: React site and admin dashboard, backed by a Django REST API."/></a>
+<img src="./project-radtrust.svg" width="410" alt="RadTrust: radiology report hallucination quantification. Final-year research on sentence-level uncertainty and per-condition evaluation of reports written by vision-language models."/>
+<a href="https://github.com/muhammadumer611/Telco-Customer-Churn"><img src="./project-churn.svg" width="410" alt="Telco Customer Churn: five classifiers compared on 7,043 customer records. Test accuracy: random forest 80.4%, logistic regression 79.6%, decision tree 76.6%, KNN 72.3%, naive Bayes 43.2%."/></a>
+<img src="./project-uniassist.svg" width="410" alt="UniAssist AI: a university FAQ chatbot that uses retrieval-augmented generation over university documents."/>
+<a href="https://github.com/muhammadumer611/Ai-Agency-Website"><img src="./project-agency.svg" width="410" alt="AI Agency Website: React site and admin dashboard, backed by a Django REST API."/></a>
 </p>
 
 **Telco Customer Churn:** [code and notebook](https://github.com/muhammadumer611/Telco-Customer-Churn)<br/>
@@ -33,12 +33,12 @@ I'm an aspiring AI engineer in Pakistan, passionate about building intelligent s
 ## Technical skills
 
 <p align="center">
-<img src="./assets/skills-ml.svg" width="410" alt="Machine learning: Scikit-learn, Pandas, NumPy, model training, model evaluation"/>
-<img src="./assets/skills-genai.svg" width="410" alt="Generative AI: large language models, Ollama, prompt engineering, FastAPI"/>
-<img src="./assets/skills-dl.svg" width="410" alt="Deep learning and vision, in research: PyTorch, TensorFlow, OpenCV, neural networks, NLP, computer vision"/>
-<img src="./assets/skills-next.svg" width="410" alt="AI systems, building now: RAG, LangChain, AI agents, vector databases, AI automation"/>
-<img src="./assets/skills-languages.svg" width="410" alt="Programming languages: Python, Kotlin, SQL, JavaScript"/>
-<img src="./assets/skills-tools.svg" width="410" alt="Tools: Git, GitHub, VS Code, Jupyter, Colab, Kaggle, Android Studio"/>
+<img src="./skills-ml.svg" width="410" alt="Machine learning: Scikit-learn, Pandas, NumPy, model training, model evaluation"/>
+<img src="./skills-genai.svg" width="410" alt="Generative AI: large language models, Ollama, prompt engineering, FastAPI"/>
+<img src="./skills-dl.svg" width="410" alt="Deep learning and vision, in research: PyTorch, TensorFlow, OpenCV, neural networks, NLP, computer vision"/>
+<img src="./skills-next.svg" width="410" alt="AI systems, building now: RAG, LangChain, AI agents, vector databases, AI automation"/>
+<img src="./skills-languages.svg" width="410" alt="Programming languages: Python, Kotlin, SQL, JavaScript"/>
+<img src="./skills-tools.svg" width="410" alt="Tools: Git, GitHub, VS Code, Jupyter, Colab, Kaggle, Android Studio"/>
 </p>
 
 <br/>
@@ -61,4 +61,4 @@ I'm an aspiring AI engineer in Pakistan, passionate about building intelligent s
 
 <br/>
 
-<a href="mailto:muhammadumer.dev.ai@gmail.com"><img src="./assets/footer.svg" width="100%" alt="Let's build something intelligent. Open to AI and machine learning roles, research and collaborations."/></a>
+<a href="mailto:muhammadumer.dev.ai@gmail.com"><img src="./footer.svg" width="100%" alt="Let's build something intelligent. Open to AI and machine learning roles, research and collaborations."/></a>
